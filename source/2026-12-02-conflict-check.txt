@@ -1,0 +1,9 @@
+Two teams. One ice slot. That’s a conflict worth catching before the schedule goes out. 🏒
+
+IceSlice includes conflict detection to help association schedulers identify scheduling clashes and review assignments before sharing the calendar.
+
+A useful habit: review flagged conflicts, adjust the affected assignments, and check the schedule again.
+
+Explore the free sample-data evaluation sandbox at iceslice.ca.
+
+#IceSlice #IceScheduling #MinorHockey #Ringette #HockeyAssociation
